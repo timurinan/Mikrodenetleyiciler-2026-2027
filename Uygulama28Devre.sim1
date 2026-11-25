@@ -1,0 +1,39 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="p16F877-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-172,-120" rotation="0" hflip="1" vflip="1" label="p16F877-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="20 MHz" Program="Uygulama28.hex" Auto_Load="false" saveEepr="true" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Hd44780" CircId="Hd44780-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-44,-172" rotation="0" hflip="1" vflip="1" label="Hd44780-2" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Ground" CircId="Ground-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-20,36" rotation="0" hflip="1" vflip="1" label="Ground-3" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-280,-112" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-4" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-280,-68" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-5" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-6" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-244,-20" rotation="-90" hflip="1" vflip="1" label="Potentiometer-6" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="500 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Ground" CircId="Ground-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-244,48" rotation="0" hflip="1" vflip="1" label="Ground-7" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Hd44780-2-PinRS" endpinid="p16F877-1-PORTB6" pointList="-28,-164,-28,-104,-116,-104" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="Hd44780-2-PinEn" endpinid="p16F877-1-PORTB7" pointList="-12,-164,-12,-112,-116,-112" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Ground-3-Gnd" endpinid="Hd44780-2-PinRW" pointList="-20,20,-20,-164" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="p16F877-1-PORTB0" endpinid="Hd44780-2-dataPin4" pointList="-116,-56,28,-56,28,-164" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="p16F877-1-PORTB1" endpinid="Hd44780-2-dataPin5" pointList="-116,-64,36,-64,36,-164" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="p16F877-1-PORTB2" endpinid="Hd44780-2-dataPin6" pointList="-116,-72,44,-72,44,-164" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="p16F877-1-PORTB3" endpinid="Hd44780-2-dataPin7" pointList="-116,-80,52,-80,52,-164" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Fixed Voltage-4-outnod" endpinid="p16F877-1-MCLR" pointList="-264,-112,-180,-112" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Ground-7-Gnd" endpinid="Potentiometer-6-PinA" pointList="-244,32,-244,-4" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Potentiometer-6-PinB" endpinid="Fixed Voltage-5-outnod" pointList="-244,-36,-244,-68,-264,-68" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Potentiometer-6-PinM" endpinid="p16F877-1-PORTA0" pointList="-228,-20,-228,-104,-180,-104" />
+
+</circuit>
