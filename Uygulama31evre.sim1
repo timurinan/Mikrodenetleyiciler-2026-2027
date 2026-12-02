@@ -1,0 +1,35 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="p16F877-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-144,-176" rotation="0" hflip="1" vflip="1" label="p16F877-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="8 MHz" Program="Uygulama30.hex" Auto_Load="false" saveEepr="true" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-256,-168" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-2" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Resistor" CircId="Resistor-4" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="12,-76" rotation="0" hflip="1" vflip="1" label="Resistor-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="DcMotor" CircId="DcMotor-5" mainComp="false" Show_id="true" Show_Val="false" Pos="64,-172" rotation="90" hflip="1" vflip="1" label="DcMotor-5" idLabPos="-22,-48" labelrot="0" valLabPos="-14,36" valLabRot="0" RPM_Nominal="60 _RPM" Volt_Nominal="5 V" Resistance="100 Ω" />
+
+<item itemtype="BJT" CircId="BJT-6" mainComp="false" Show_id="false" Show_Val="false" Pos="56,-76" rotation="0" hflip="1" vflip="1" label="BJT-6" idLabPos="18,0" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="Battery" CircId="Battery-7" mainComp="false" Show_id="false" Show_Val="false" Pos="160,-240" rotation="0" hflip="1" vflip="1" label="Battery-7" idLabPos="-18,-22" labelrot="0" valLabPos="-10,10" valLabRot="0" Voltage="5 V" Resistance="1 mΩ" />
+
+<item itemtype="Ground" CircId="Ground-8" mainComp="false" Show_id="false" Show_Val="false" Pos="64,32" rotation="0" hflip="1" vflip="1" label="Ground-8" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-9" mainComp="false" Pos="64,-8" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Fixed Voltage-2-outnod" endpinid="p16F877-1-MCLR" pointList="-240,-168,-152,-168" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="p16F877-1-PORTC2" endpinid="Resistor-4-lPin" pointList="-152,-40,-180,-40,-180,28,-32,28,-32,-76,-4,-76" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="BJT-6-base" endpinid="Resistor-4-rPin" pointList="40,-76,28,-76" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="BJT-6-collector" endpinid="DcMotor-5-rPin" pointList="64,-92,64,-132" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Battery-7-lPin" endpinid="DcMotor-5-lPin" pointList="144,-240,64,-240,64,-212" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Battery-7-rPin" endpinid="Node-9-1" pointList="176,-240,176,-8,64,-8" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Ground-8-Gnd" endpinid="Node-9-0" pointList="64,16,64,-8" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Node-9-2" endpinid="BJT-6-emiter" pointList="64,-8,64,-60" />
+
+</circuit>

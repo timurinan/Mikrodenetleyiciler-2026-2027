@@ -1,0 +1,65 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="p16F877-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-144,-172" rotation="0" hflip="1" vflip="1" label="p16F877-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="8 MHz" Program="Uygulama33.hex" Auto_Load="false" saveEepr="true" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-256,-168" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-2" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Resistor" CircId="Resistor-4" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="24,36" rotation="0" hflip="1" vflip="1" label="Resistor-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="DcMotor" CircId="DcMotor-5" mainComp="false" Show_id="true" Show_Val="false" Pos="76,-60" rotation="90" hflip="1" vflip="1" label="DcMotor-5" idLabPos="-22,-48" labelrot="0" valLabPos="-14,36" valLabRot="0" RPM_Nominal="60 _RPM" Volt_Nominal="5 V" Resistance="100 Ω" />
+
+<item itemtype="BJT" CircId="BJT-6" mainComp="false" Show_id="false" Show_Val="false" Pos="68,36" rotation="0" hflip="1" vflip="1" label="BJT-6" idLabPos="18,0" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="Battery" CircId="Battery-7" mainComp="false" Show_id="false" Show_Val="false" Pos="172,-128" rotation="0" hflip="1" vflip="1" label="Battery-7" idLabPos="-18,-22" labelrot="0" valLabPos="-10,10" valLabRot="0" Voltage="5 V" Resistance="1 mΩ" />
+
+<item itemtype="Ground" CircId="Ground-8" mainComp="false" Show_id="false" Show_Val="false" Pos="76,144" rotation="0" hflip="1" vflip="1" label="Ground-8" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-23" mainComp="false" Show_id="false" Show_Val="false" Pos="-276,48" rotation="0" hflip="1" vflip="1" label="Ground-23" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-31" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-276,-64" rotation="-90" hflip="1" vflip="1" label="Potentiometer-31" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="162 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-340,-132" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-32" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Hd44780" CircId="Hd44780-33" mainComp="false" Show_id="true" Show_Val="false" Pos="-32,-200" rotation="0" hflip="1" vflip="1" label="Hd44780-33" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Ground" CircId="Ground-34" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,-72" rotation="0" hflip="1" vflip="1" label="Ground-34" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-9" mainComp="false" Pos="76,104" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Fixed Voltage-2-outnod" endpinid="p16F877-1-MCLR" pointList="-240,-168,-152,-168,-152,-164" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="BJT-6-base" endpinid="Resistor-4-rPin" pointList="52,36,40,36" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="BJT-6-collector" endpinid="DcMotor-5-rPin" pointList="76,20,76,-20" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Battery-7-lPin" endpinid="DcMotor-5-lPin" pointList="156,-128,76,-128,76,-100" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Battery-7-rPin" endpinid="Node-9-1" pointList="188,-128,188,104,76,104" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Ground-8-Gnd" endpinid="Node-9-0" pointList="76,128,76,104" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Node-9-2" endpinid="BJT-6-emiter" pointList="76,104,76,52" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="p16F877-1-PORTC2" endpinid="Resistor-4-lPin" pointList="-152,-36,-152,112,-20,112,-20,36,8,36" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="Fixed Voltage-32-outnod" endpinid="Potentiometer-31-PinB" pointList="-324,-132,-276,-132,-276,-80" />
+
+<item itemtype="Connector" uid="Connector-67" startpinid="Ground-23-Gnd" endpinid="Potentiometer-31-PinA" pointList="-276,32,-276,-48" />
+
+<item itemtype="Connector" uid="Connector-68" startpinid="Potentiometer-31-PinM" endpinid="p16F877-1-PORTA0" pointList="-260,-64,-200,-64,-200,-156,-152,-156" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="p16F877-1-PORTB4" endpinid="Hd44780-33-PinRS" pointList="-88,-140,-16,-140,-16,-192" />
+
+<item itemtype="Connector" uid="Connector-71" startpinid="Hd44780-33-PinEn" endpinid="p16F877-1-PORTB5" pointList="0,-192,0,-148,-88,-148" />
+
+<item itemtype="Connector" uid="Connector-72" startpinid="Ground-34-Gnd" endpinid="Hd44780-33-PinRW" pointList="-8,-88,-8,-192" />
+
+<item itemtype="Connector" uid="Connector-73" startpinid="Hd44780-33-dataPin4" endpinid="p16F877-1-PORTB0" pointList="40,-192,40,-108,-88,-108" />
+
+<item itemtype="Connector" uid="Connector-74" startpinid="Hd44780-33-dataPin5" endpinid="p16F877-1-PORTB1" pointList="48,-192,48,-116,-88,-116" />
+
+<item itemtype="Connector" uid="Connector-75" startpinid="Hd44780-33-dataPin6" endpinid="p16F877-1-PORTB2" pointList="56,-192,56,-124,-88,-124" />
+
+<item itemtype="Connector" uid="Connector-76" startpinid="Hd44780-33-dataPin7" endpinid="p16F877-1-PORTB3" pointList="64,-192,64,-132,-88,-132" />
+
+</circuit>
