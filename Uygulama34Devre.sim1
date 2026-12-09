@@ -1,0 +1,15 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="p16F877-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-264,-132" rotation="0" hflip="1" vflip="1" label="p16F877-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="8 MHz" Program="../../Users/PC/Desktop/Mikrodenetleyiciler-DersOrnekleri_2026_2027/Uygulama34.hex" Auto_Load="false" saveEepr="true" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="SerialTerm" CircId="SerialTerm-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-56,-48" rotation="0" hflip="1" vflip="1" label="SerialTerm-2" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-340,-124" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-3" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="p16F877-1-PORTC6" endpinid="SerialTerm-2-pin1" pointList="-208,-4,-120,-4,-120,-40,-80,-40" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="SerialTerm-2-pin0" endpinid="p16F877-1-PORTC7" pointList="-80,-56,-160,-56,-160,-12,-208,-12" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Fixed Voltage-3-outnod" endpinid="p16F877-1-MCLR" pointList="-324,-124,-272,-124" />
+
+</circuit>
