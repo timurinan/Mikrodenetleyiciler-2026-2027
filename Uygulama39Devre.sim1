@@ -1,0 +1,49 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-392,-132" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-2" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="12 V" Out="true" />
+
+<item itemtype="MCU" CircId="p16F877-40" mainComp="false" Show_id="true" Show_Val="false" Pos="-296,-140" rotation="0" hflip="1" vflip="1" label="p16F877-40" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="20 MHz" Program="Uygulama38.hex" Auto_Load="false" saveEepr="true" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Hd44780" CircId="Hd44780-46" mainComp="false" Show_id="true" Show_Val="false" Pos="-204,-184" rotation="0" hflip="1" vflip="1" label="Hd44780-46" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Ground" CircId="Ground-47" mainComp="false" Show_id="false" Show_Val="false" Pos="-180,-48" rotation="0" hflip="1" vflip="1" label="Ground-47" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="LDR" CircId="LDR-48" mainComp="false" ShowProp="Lux" Show_id="false" Show_Val="true" Pos="-380,4" rotation="90" hflip="1" vflip="1" label="LDR-48" idLabPos="-16,-24" labelrot="0" valLabPos="-16,30" valLabRot="0" Lux="1000 Lux" Min_Lux="0 Lux" Max_Lux="1000 Lux" Dial_Step="0 Lux" Gamma="0.8582" R1="127410 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Resistor" CircId="Resistor-50" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-380,-44" rotation="90" hflip="1" vflip="1" label="Resistor-50" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="1000 Ω" />
+
+<item itemtype="Ground" CircId="Ground-51" mainComp="false" Show_id="false" Show_Val="false" Pos="-380,72" rotation="0" hflip="1" vflip="1" label="Ground-51" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-52" mainComp="false" Pos="-380,-20" />
+
+<item itemtype="Node" CircId="Node-55" mainComp="false" Pos="-364,-132" />
+
+<item itemtype="Connector" uid="Connector-135" startpinid="Hd44780-46-PinRS" endpinid="p16F877-40-PORTB4" pointList="-188,-176,-188,-108,-240,-108" />
+
+<item itemtype="Connector" uid="Connector-136" startpinid="Hd44780-46-PinEn" endpinid="p16F877-40-PORTB5" pointList="-172,-176,-172,-116,-240,-116" />
+
+<item itemtype="Connector" uid="Connector-137" startpinid="Ground-47-Gnd" endpinid="Hd44780-46-PinRW" pointList="-180,-64,-180,-176" />
+
+<item itemtype="Connector" uid="Connector-138" startpinid="Hd44780-46-dataPin4" endpinid="p16F877-40-PORTB0" pointList="-132,-176,-132,-76,-240,-76" />
+
+<item itemtype="Connector" uid="Connector-139" startpinid="Hd44780-46-dataPin5" endpinid="p16F877-40-PORTB1" pointList="-124,-176,-124,-84,-240,-84" />
+
+<item itemtype="Connector" uid="Connector-140" startpinid="Hd44780-46-dataPin6" endpinid="p16F877-40-PORTB2" pointList="-116,-176,-116,-92,-240,-92" />
+
+<item itemtype="Connector" uid="Connector-141" startpinid="Hd44780-46-dataPin7" endpinid="p16F877-40-PORTB3" pointList="-108,-176,-108,-100,-240,-100" />
+
+<item itemtype="Connector" uid="Connector-144" startpinid="Ground-51-Gnd" endpinid="LDR-48-rPin" pointList="-380,56,-380,20" />
+
+<item itemtype="Connector" uid="Connector-146" startpinid="LDR-48-lPin" endpinid="Node-52-0" pointList="-380,-12,-380,-20" />
+
+<item itemtype="Connector" uid="Connector-147" startpinid="Node-52-2" endpinid="Resistor-50-rPin" pointList="-380,-20,-380,-28" />
+
+<item itemtype="Connector" uid="Connector-145" startpinid="p16F877-40-PORTA0" endpinid="Node-52-1" pointList="-304,-124,-348,-124,-348,-20,-380,-20" />
+
+<item itemtype="Connector" uid="Connector-156" startpinid="Resistor-50-lPin" endpinid="Node-55-1" pointList="-380,-60,-380,-96,-364,-96,-364,-132" />
+
+<item itemtype="Connector" uid="Connector-157" startpinid="Fixed Voltage-2-outnod" endpinid="Node-55-0" pointList="-376,-132,-364,-132" />
+
+<item itemtype="Connector" uid="Connector-158" startpinid="Node-55-2" endpinid="p16F877-40-MCLR" pointList="-364,-132,-304,-132" />
+
+</circuit>

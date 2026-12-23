@@ -1,0 +1,43 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="KeyPad" CircId="KeyPad-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-416,-28" rotation="0" hflip="1" vflip="1" label="KeyPad-1" idLabPos="-8,-16" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="3" Key_Labels="123456789*0#" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-392,-132" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-2" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="12 V" Out="true" />
+
+<item itemtype="MCU" CircId="p16F877-40" mainComp="false" Show_id="true" Show_Val="false" Pos="-296,-140" rotation="0" hflip="1" vflip="1" label="p16F877-40" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="20 MHz" Program="Uygulama37.hex" Auto_Load="false" saveEepr="true" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Hd44780" CircId="Hd44780-46" mainComp="false" Show_id="true" Show_Val="false" Pos="-204,-184" rotation="0" hflip="1" vflip="1" label="Hd44780-46" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Ground" CircId="Ground-47" mainComp="false" Show_id="false" Show_Val="false" Pos="-180,-48" rotation="0" hflip="1" vflip="1" label="Ground-47" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Connector" uid="Connector-95" startpinid="p16F877-40-PORTC0" endpinid="KeyPad-1-Pin0" pointList="-304,-20,-368,-20" />
+
+<item itemtype="Connector" uid="Connector-96" startpinid="p16F877-40-PORTC1" endpinid="KeyPad-1-Pin1" pointList="-304,-12,-348,-12,-348,-4,-368,-4" />
+
+<item itemtype="Connector" uid="Connector-97" startpinid="p16F877-40-PORTC2" endpinid="KeyPad-1-Pin2" pointList="-304,-4,-332,-4,-332,12,-368,12" />
+
+<item itemtype="Connector" uid="Connector-98" startpinid="p16F877-40-PORTC3" endpinid="KeyPad-1-Pin3" pointList="-304,4,-320,4,-320,28,-368,28" />
+
+<item itemtype="Connector" uid="Connector-99" startpinid="KeyPad-1-Pin6" endpinid="p16F877-40-PORTD0" pointList="-384,44,-312,44,-312,12,-304,12" />
+
+<item itemtype="Connector" uid="Connector-100" startpinid="KeyPad-1-Pin5" endpinid="p16F877-40-PORTD1" pointList="-400,44,-400,52,-304,52,-304,20" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="KeyPad-1-Pin4" endpinid="p16F877-40-PORTD2" pointList="-416,44,-416,60,-220,60,-220,20,-240,20" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Fixed Voltage-2-outnod" endpinid="p16F877-40-MCLR" pointList="-376,-132,-304,-132" />
+
+<item itemtype="Connector" uid="Connector-135" startpinid="Hd44780-46-PinRS" endpinid="p16F877-40-PORTB4" pointList="-188,-176,-188,-108,-240,-108" />
+
+<item itemtype="Connector" uid="Connector-136" startpinid="Hd44780-46-PinEn" endpinid="p16F877-40-PORTB5" pointList="-172,-176,-172,-116,-240,-116" />
+
+<item itemtype="Connector" uid="Connector-137" startpinid="Ground-47-Gnd" endpinid="Hd44780-46-PinRW" pointList="-180,-64,-180,-176" />
+
+<item itemtype="Connector" uid="Connector-138" startpinid="Hd44780-46-dataPin4" endpinid="p16F877-40-PORTB0" pointList="-132,-176,-132,-76,-240,-76" />
+
+<item itemtype="Connector" uid="Connector-139" startpinid="Hd44780-46-dataPin5" endpinid="p16F877-40-PORTB1" pointList="-124,-176,-124,-84,-240,-84" />
+
+<item itemtype="Connector" uid="Connector-140" startpinid="Hd44780-46-dataPin6" endpinid="p16F877-40-PORTB2" pointList="-116,-176,-116,-92,-240,-92" />
+
+<item itemtype="Connector" uid="Connector-141" startpinid="Hd44780-46-dataPin7" endpinid="p16F877-40-PORTB3" pointList="-108,-176,-108,-100,-240,-100" />
+
+</circuit>

@@ -1,0 +1,12 @@
+0	1	mikroCPIC1618.exe -MSF -DBG -pP16F877 -DL -O11111114 -fo8 -N"C:\Users\PC\Desktop\Mikrodenetleyiciler-DersOrnekleri_2026_2027\Uygulama37.mcppi" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Defs\" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" -SP"C:\Users\PC\Desktop\Mikrodenetleyiciler-DersOrnekleri_2026_2027\" -IP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" "Uygulama37.c" "__Lib_Math.mcl" "__Lib_MathDouble.mcl" "__Lib_System.mcl" "__Lib_Delays.mcl" "__Lib_CString.mcl" "__Lib_LcdConsts.mcl" "__Lib_Lcd.mcl"	 
+hint: 0	1139	Available RAM: 352 [bytes], Available ROM: 8192 [bytes]	 
+diagnostics: 0	122	Compilation Started	Uygulama37.c
+warning: 34	1503	Result is not defined in function: 'init'	Uygulama37.c
+diagnostics: 115	123	Compiled Successfully	Uygulama37.c
+diagnostics: 0	127	All files Compiled in 110 ms	 
+hint: 0	1144	Used RAM (bytes): 69 (20%)  Free RAM (bytes): 283 (80%)	Used RAM (bytes): 69 (20%)  Free RAM (bytes): 283 (80%)
+hint: 0	1144	Used ROM (program words): 701 (9%)  Free ROM (program words): 7491 (91%)	Used ROM (program words): 701 (9%)  Free ROM (program words): 7491 (91%)
+diagnostics: 0	125	Project Linked Successfully	Uygulama37.mcppi
+diagnostics: 0	128	Linked in 31 ms	 
+diagnostics: 0	129	Project 'Uygulama37.mcppi' completed: 281 ms	 
+diagnostics: 0	103	Finished successfully: 23 Ara 2026, 11:05:15	Uygulama37.mcppi
